@@ -1,0 +1,36 @@
+.jumbotron h1 {
+    outline: 2px solid red;
+}
+nav.nav > * {
+    outline: 2px solid yellow;
+}
+.jumbotron a {
+    outline: 2px solid green;
+}
+.blog-post:first-of-type {
+    outline: 2px solid purple;
+}
+.blog-post:first-of-type hr {
+    background-color: red;
+}
+nav.nav > :nth-child(even) {
+    background-color: chocolate;
+}
+.blog-sidebar > div:nth-of-type(2) ol li {
+    outline: 2px solid cornflowerblue;
+}
+.blog-post:nth-of-type(2) .blog-post-meta a {
+    outline: 2px solid blue;
+}
+.blog-post:nth-of-type(3) li:nth-child(2) {
+  outline: 2px solid lemonchiffon;
+}
+a.float-right {
+    outline: 2px solid magenta;
+}
+.blog-pagination a.btn:nth-of-type(2){
+    outline: 2px solid lime;
+}
+.blog-footer a:nth-of-type(2) {
+    outline: 2px solid tomato;
+}
